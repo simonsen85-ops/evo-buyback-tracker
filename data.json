@@ -4,7 +4,7 @@
   "exchange": "Nasdaq Stockholm",
   "total_shares": 199226613,
   "currency": "SEK",
-  "current_price": 856.0,
+  "current_price": 893.0,
   "programs": [
     {
       "id": 1,
@@ -3119,8 +3119,100 @@
       "avg_volume_20d": 326218,
       "buyback_pct_of_volume": 22.9,
       "utilization_pct": 99.3
+    },
+    {
+      "uid": "evo-mfn-acquisitions-of-own-shares-in-evolution-ab-publ-22",
+      "announcement_date": "2026-12-04",
+      "source": "evolution_html",
+      "source_url": "https://storage.mfn.se/fe0d1691-7b18-4f18-ad63-f4f933948a30/acquisitions-of-own-shares-in-evolution-ab-publ.pdf",
+      "period_start": "2026-11-30",
+      "period_end": "2026-12-04",
+      "week_shares": 321000,
+      "week_amount": 283274647,
+      "week_avg_price": 882.4755,
+      "acc_shares": 321000,
+      "acc_amount": 19313568530,
+      "treasury_shares": 4798066,
+      "total_shares_outstanding": 183058121,
+      "max_program_shares": null,
+      "program_id": 4,
+      "daily_transactions": [
+        {
+          "date": "2026-11-30",
+          "shares": 84000,
+          "avg_price": 896.6224,
+          "amount": 75316282
+        },
+        {
+          "date": "2026-12-01",
+          "shares": 84000,
+          "avg_price": 897.0981,
+          "amount": 75356240
+        },
+        {
+          "date": "2026-12-02",
+          "shares": 50000,
+          "avg_price": 873.0467,
+          "amount": 43652335
+        },
+        {
+          "date": "2026-12-03",
+          "shares": 58000,
+          "avg_price": 859.1701,
+          "amount": 49831866
+        },
+        {
+          "date": "2026-12-04",
+          "shares": 45000,
+          "avg_price": 869.2872,
+          "amount": 39117924
+        }
+      ],
+      "completed": false,
+      "market_volume": 4234267,
+      "max_allowed_week": 531600,
+      "daily_volume_detail": [
+        {
+          "date": "2026-11-30",
+          "day_volume": 2061187,
+          "avg_20d": 338255,
+          "max_allowed": 84564,
+          "source": "nasdaq"
+        },
+        {
+          "date": "2026-12-01",
+          "day_volume": 712142,
+          "avg_20d": 425946,
+          "max_allowed": 106486,
+          "source": "nasdaq"
+        },
+        {
+          "date": "2026-12-02",
+          "day_volume": 485382,
+          "avg_20d": 447283,
+          "max_allowed": 111821,
+          "source": "nasdaq"
+        },
+        {
+          "date": "2026-12-03",
+          "day_volume": 464022,
+          "avg_20d": 455399,
+          "max_allowed": 113850,
+          "source": "nasdaq"
+        },
+        {
+          "date": "2026-12-04",
+          "day_volume": 511534,
+          "avg_20d": 459517,
+          "max_allowed": 114879,
+          "source": "nasdaq"
+        }
+      ],
+      "avg_volume_20d": 425280,
+      "buyback_pct_of_volume": 7.6,
+      "utilization_pct": 60.4
     }
   ],
-  "last_updated": "2026-12-04T23:24:00.129427+00:00",
+  "last_updated": "2026-12-08T05:16:32.296470+00:00",
   "nasdaq_daily_volumes": {}
 }
