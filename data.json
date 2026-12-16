@@ -4,7 +4,7 @@
   "exchange": "Nasdaq Stockholm",
   "total_shares": 199226613,
   "currency": "SEK",
-  "current_price": 881.6,
+  "current_price": 888.8,
   "programs": [
     {
       "id": 1,
@@ -3305,6 +3305,6 @@
       "utilization_pct": 43.5
     }
   ],
-  "last_updated": "2026-12-16T07:44:45.911861+00:00",
+  "last_updated": "2026-12-16T23:09:34.027873+00:00",
   "nasdaq_daily_volumes": {}
 }
