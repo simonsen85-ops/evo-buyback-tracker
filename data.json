@@ -3395,8 +3395,74 @@
       "avg_volume_20d": 485294,
       "buyback_pct_of_volume": 15.2,
       "utilization_pct": 62.1
+    },
+    {
+      "uid": "evo-mfn-acquisitions-of-own-shares-in-evolution-ab-publ-25",
+      "announcement_date": "2026-12-23",
+      "source": "evolution_html",
+      "source_url": "https://storage.mfn.se/3bd566c4-119a-4466-a8bb-06970fe9154e/acquisitions-of-own-shares-in-evolution-ab-publ.pdf",
+      "period_start": "2026-12-21",
+      "period_end": "2026-12-23",
+      "week_shares": 210780,
+      "week_amount": 190301016,
+      "week_avg_price": 902.8419,
+      "acc_shares": 210780,
+      "acc_amount": 20069759773,
+      "treasury_shares": 5643936,
+      "total_shares_outstanding": 183058121,
+      "max_program_shares": null,
+      "program_id": 4,
+      "daily_transactions": [
+        {
+          "date": "2026-12-21",
+          "shares": 70000,
+          "avg_price": 896.4579,
+          "amount": 62752053
+        },
+        {
+          "date": "2026-12-22",
+          "shares": 70780,
+          "avg_price": 904.5472,
+          "amount": 64023851
+        },
+        {
+          "date": "2026-12-23",
+          "shares": 70000,
+          "avg_price": 907.5016,
+          "amount": 63525112
+        }
+      ],
+      "completed": false,
+      "market_volume": 1072721,
+      "max_allowed_week": 387540,
+      "daily_volume_detail": [
+        {
+          "date": "2026-12-21",
+          "day_volume": 401260,
+          "avg_20d": 514744,
+          "max_allowed": 128686,
+          "source": "yahoo"
+        },
+        {
+          "date": "2026-12-22",
+          "day_volume": 281281,
+          "avg_20d": 519853,
+          "max_allowed": 129963,
+          "source": "yahoo"
+        },
+        {
+          "date": "2026-12-23",
+          "day_volume": 390180,
+          "avg_20d": 515564,
+          "max_allowed": 128891,
+          "source": "yahoo"
+        }
+      ],
+      "avg_volume_20d": 516720,
+      "buyback_pct_of_volume": 19.6,
+      "utilization_pct": 54.4
     }
   ],
-  "last_updated": "2026-12-25T21:25:51.330068+00:00",
+  "last_updated": "2026-12-29T00:43:06.287598+00:00",
   "nasdaq_daily_volumes": {}
 }
